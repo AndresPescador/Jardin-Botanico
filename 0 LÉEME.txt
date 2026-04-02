@@ -1,0 +1,15 @@
+Grupos GIIRA y MULTIMEDIA INTERACTIVA Y ANIMACION DIGITAL 
+
+Garden'Species D&M
+
+==================================================
+
+========================s==========================
+
+Contenido:
+
+1. Ficha de Catalogación (según COLCIENCIAS y UDFJC).
+2. Manual Desarrollador
+3. Manual de Usuario
+4. Código-Fuente.zip --> código fuente
+5. Videos demostrativos
